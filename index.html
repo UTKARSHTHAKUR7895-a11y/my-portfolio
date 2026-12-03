@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utkarsh | My Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333;
+    line-height: 1.7;
+}
+
+nav {
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+nav h3 {
+    color: #2563eb;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.hero {
+    padding-top: 110px;
+    padding-bottom: 110px;
+    background: #f8fafc;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #2563eb;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #666;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 10px 22px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+h2 {
+    font-size: 27px;
+    margin-bottom: 22px;
+    color: #222;
+}
+
+.about p {
+    max-width: 800px;
+    color: #666;
+}
+
+.skills {
+    background: #f8fafc;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    padding: 9px 18px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.project {
+    border: 1px solid #eee;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+}
+
+.project h3 {
+    margin-bottom: 7px;
+}
+
+.project p {
+    color: #666;
+}
+
+.project a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.education {
+    background: #f8fafc;
+}
+
+.education p {
+    color: #666;
+}
+
+.contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #f8fafc;
+    color: #777;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h3>Utkarsh.</h3>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm <span>Utkarsh Pratap Singh</span></h1>
+    <p>
+        A first-year Computer Science student specializing in
+        Artificial Intelligence and Machine Learning.
+        I am learning programming, web development and exploring
+        new technologies.
+    </p>
+    <a href="#about">Know More About Me</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am currently pursuing B.Tech in Computer Science
+        and Engineering (AI & ML) at K.R. Mangalam University.
+        I am interested in technology, programming and
+        problem-solving. I enjoy learning new skills and
+        applying my knowledge through practical projects.
+    </p>
+</section>
+
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Python</span>
+        <span>JavaScript (Learning)</span>
+        <span>Git & GitHub</span>
+        <span>AI & ML (Learning)</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Personal Portfolio Website</h3>
+        <p>A personal website created using HTML and CSS.</p>
+        <a href="https://github.com/UTKARSHTHAKUR7895-a11y">
+            GitHub Profile →
+        </a>
+    </div>
+
+    <div class="project">
+        <h3>Python Programming Practice</h3>
+        <p>Beginner Python programs and problem-solving exercises.</p>
+        <a href="https://github.com/UTKARSHTHAKUR7895-a11y">
+            GitHub Profile →
+        </a>
+    </div>
+</section>
+
+<section class="education" id="education">
+    <h2>Education</h2>
+    <h3>B.Tech CSE (AI & ML)</h3>
+    <p>K.R. Mangalam University</p>
+    <p>2026 – Present</p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>GitHub:
+        <a href="https://github.com/UTKARSHTHAKUR7895-a11y">
+            Visit my GitHub
+        </a>
+    </p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/utkarsh-singh-84b70933b/">
+            Connect on LinkedIn
+        </a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Utkarsh Pratap Singh. All rights reserved.
+</footer>
+
+</body>
+</html>
